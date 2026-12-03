@@ -19,9 +19,9 @@ ENV/
 .DS_Store
 **/.DS_Store
 
-# Data (ignore raw & processed data files, keep folders via .gitkeep)
+# Data (ignore all raw data except its README)
 data/raw/*
-!data/raw/.gitkeep
+!data/raw/README
 data/processed/*
 !data/processed/.gitkeep
 *.dat
