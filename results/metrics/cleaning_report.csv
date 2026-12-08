@@ -1,0 +1,30 @@
+table,step,rows_or_values_affected,note
+users,whitespace / encoding fixed in 'gender',0,
+users,whitespace / encoding fixed in 'zip',0,
+users,rows with invalid id / gender / age / occupation removed,0,
+users,duplicated user_id removed,0,
+users,column 'zip' dropped (not useful here),1,1 column
+movies,whitespace / encoding fixed in 'title',0,
+movies,whitespace / encoding fixed in 'genres',0,
+movies,rows with missing id or title removed,0,
+movies,duplicated movie_id removed,0,
+movies,titles that still look mis-encoded (check by eye if > 0),0,
+movies,year extracted from title,3883,
+movies,movies with no year in the title,0,
+movies,titles with the article moved to the front,919,
+movies,movies with an alternative title,269,
+movies,implausible release years (outside 1880-2010),0,
+movies,genre strings tidied (case / spaces / repeats),0,
+movies,genres outside the 18 official ones,0,none
+movies,movies with no genre at all,0,
+movies,movies sharing the same clean title and year (ambiguous),0,
+ratings,rows with missing / non-numeric values removed,0,
+ratings,rows with a rating outside 1-5 removed,0,
+ratings,rows with an invalid timestamp removed,0,
+ratings,"repeated (user, movie) pairs removed (kept the latest)",0,
+ratings,rows whose movie_id is not in movies removed,0,
+ratings,rows whose user_id is not in users removed,0,
+ratings,'liked' label added (rating >= 4),575281,number of liked ratings
+movies,"movies with no ratings (can be recommended, not evaluated)",177,
+users,users with no ratings left,0,
+ratings,users with fewer than 20 ratings (MovieLens 1M guarantees >= 20),0,min = 20
