@@ -1,0 +1,5 @@
+,users,movies,ratings,liked ratings,density %,% users kept,% ratings kept
+0. input (ratings_clean.csv),6040,3706,1000209,575281,4.47,100.0,100.0
+1. movies with a valid plot,6040,3591,974160,561775,4.49,100.0,97.4
+2. users with >= 10 ratings,6040,3591,974160,561775,4.49,100.0,97.4
+3. users with >= 5 liked movies,6032,3590,973863,561758,4.5,99.9,97.4
