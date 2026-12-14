@@ -10,3 +10,4 @@ tqdm
 pgvector
 tmdbsimple
 requests
+torchvision
