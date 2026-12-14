@@ -27,3 +27,8 @@ data/processed/*
 *.dat
 *.zip
 data/raw/temp/
+
+# Generated embeddings (keep folder via .gitkeep)
+src/embeddings/*
+!src/embeddings/.gitkeep
+
