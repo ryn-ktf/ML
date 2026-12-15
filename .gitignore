@@ -32,3 +32,5 @@ data/raw/temp/
 src/embeddings/*
 !src/embeddings/.gitkeep
 
+src/evaluation/*
+src/models/*
